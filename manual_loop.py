@@ -5,7 +5,7 @@ from tools import get_assignments, get_courses, get_today
 
 load_dotenv()  # without this the API key is not found
 
-MODEL = "claude-haiku-5-5"
+MODEL = "claude-sonnet-4-6"
 client = anthropic.Anthropic()
 
 # the schema of the tools, written by hand

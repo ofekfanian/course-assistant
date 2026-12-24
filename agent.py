@@ -8,7 +8,7 @@ from tools import (add_assignment, add_course, add_note, get_assignments,
 
 load_dotenv()
 
-MODEL = "anthropic:claude-haiku-5-5"
+MODEL = "anthropic:claude-sonnet-4-6"
 
 SYSTEM_PROMPT = """You are an assistant that helps a student manage courses, assignments and notes.
 Use your tools for everything, do not guess.
